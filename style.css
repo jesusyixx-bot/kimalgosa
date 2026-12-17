@@ -8,12 +8,12 @@ nav ul li{font-weight: 8; font-size: 10px; color: #ffffff;}
 nav ul li.bar{display: block; font-weight: 800; width: 83px; text-align: center;}
 
 .cont0{width: 100%; height: 100%; object-fit: cover; border-radius: 20px}
-.cont0 ul{background: url(video/back_video.mp4);}
+.cont0 ul{background: url(video/Back_video.mp4);}
 .cont0 ul{background-image: url(img/logo_N.png);}
 .logo_1{position: absolute; width: 80%; left: 50%; top: 80%; transform: translate(-50%, -50%); z-index: 1;}
-.back_video{background: url(video/back_video.mp4);}
+.back_video{background: url(video/Back_video.mp4); width: 100%; height: 100%; object-fit: cover; display: block;}
 
-.cont1{width: 100%; height: 225px;}
+.cont1{width: 100%; height: 225px; scroll-margin-top: 100px;}
 .cont1 ul li.s1{background-image: url(img/yuni.png);}
 .cont1 ul li.s2{background-image: url(img/logo_R.png);}
 .cont1 .wrap{width: 1000px; height: 100%; margin: auto; position: relative}
@@ -29,7 +29,7 @@ nav ul li.bar{display: block; font-weight: 800; width: 83px; text-align: center;
 .txt2{color: #555555; letter-spacing: 8px; font-weight: 800;}
 .txt3, .txt4{color: #555555; letter-spacing: 5px; line-height: 127%; font-weight: normal;}
 
-.cont2{width: 100%; height: auto; position: relative;}
+.cont2{width: 100%; height: auto; position: relative; scroll-margin-top: -650px;}
 .cont2 ul li.s3{background-image: url(img/art_01.png);}
 .cont2 ul li.s4{background-image: url(img/art_02.jpg);}
 .cont2 ul li.s5{background-image: url(img/art_03.jpg);}
