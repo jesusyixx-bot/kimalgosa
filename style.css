@@ -8,7 +8,7 @@ nav ul li{font-weight: 8; font-size: 10px; color: #ffffff;}
 nav ul li.bar{display: block; font-weight: 800; width: 83px; text-align: center;}
 
 .cont0{width: 100%; height: 100%; object-fit: cover; border-radius: 20px}
-.cont0 ul{background: url(video/Back_video.mp4);}
+.cont0 ul{background: url(video/Back_video.mp4); width: 100%; height: 100%; object-fit: cover; display: block;}
 .cont0 ul{background-image: url(img/logo_N.png);}
 .logo_1{position: absolute; width: 80%; left: 50%; top: 80%; transform: translate(-50%, -50%); z-index: 1;}
 .back_video{background: url(video/Back_video.mp4); width: 100%; height: 100%; object-fit: cover; display: block;}
